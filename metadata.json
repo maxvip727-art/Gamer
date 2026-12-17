@@ -1,0 +1,6 @@
+{
+  "name": "Namangan Skywatch",
+  "description": "Monthly meteorological observatory, 30-day weather calendar, thermal trends, and daily climate telemetry for Namangan, Uzbekistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
